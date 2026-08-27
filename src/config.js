@@ -5,12 +5,12 @@ const CONFIG = {
   passcode: "TANISHA",
   sisterName: "Tanisha",
   yourName: "Kush",
-  // YouTube Music: Meri Behna (seIrKU9V8ZI) - Rakhi song
-  youtubeId: "seIrKU9V8ZI",
+  // YouTube Music: Savera - Iqlipse Nova & Anubha Bajaj (SC2sYyq0Zog)
+  youtubeId: "SC2sYyq0Zog",
   // Fallback audio if YouTube fails
   audioUrl: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3",
   // Featured lyric line from the song
-  songLyric: "Meri behna, tu hi mera gaurav hai! 💫",
+  songLyric: "Tu hi savera hai, andheron mein roshni 💫",
   images: {
     // Mascot - keep cute placeholder
     mascot: "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=400&h=400&fit=crop",
@@ -25,10 +25,9 @@ const CONFIG = {
       "/photos/solo5.jpg",
       "/photos/solo6.jpg",
     ],
-    // Photos with both Kush & Tanisha together
+    // Photos with both Kush & Tanisha together (with2 removed)
     withPhotos: [
       "/photos/with1.jpg",
-      "/photos/with2.jpg",
       "/photos/with3.jpg",
     ],
     // Memory grid - mix of solo + with photos
@@ -36,7 +35,7 @@ const CONFIG = {
       "/photos/solo5.jpg",
       "/photos/with1.jpg",
       "/photos/solo1.jpg",
-      "/photos/with2.jpg",
+      "/photos/with3.jpg",
     ],
   },
   texts: {
@@ -49,7 +48,7 @@ const CONFIG = {
     vinylLetter:
       "Dear Tanisha, on this Rakhi, I want you to know that even though you steal my clothes, win every argument, and have a talent for teasing me mercilessly \u2013 you're also the most caring, supportive, and fun person in my life. You've taught me patience (really!) and how to laugh at myself. I'm lucky to have you as my sister. Love you loads!",
     // Song lyric displayed on vinyl page
-    songLyricFull: "\u201CMeri behna, meri behna\u201D \u2014 tu hi meri duniya, tu hi mera gaurav hai!",
+    songLyricFull: "\u201CTu hi savera, tu hi savere\u201D \u2014 andheron mein bhi tu roshni hai!",
     jarItems: [
       "Your smile that lights up the room",
       "How you always listen (even when I'm boring)",

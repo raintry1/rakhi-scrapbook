@@ -22,3 +22,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Private photos - not for public GitHub (local only, use private repo)
+public/photos/
+images/
