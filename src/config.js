@@ -1,17 +1,42 @@
 // ================= CUSTOMIZE HERE =================
+// NOTE: Photos in public/photos/ are LOCAL ONLY (.gitignored) - won't go to GitHub
+// Add images there manually, they are served at /photos/filename.jpg
 const CONFIG = {
   passcode: "TANISHA",
   sisterName: "Tanisha",
   yourName: "Kush",
+  // YouTube Music: Meri Behna (seIrKU9V8ZI) - Rakhi song
+  youtubeId: "seIrKU9V8ZI",
+  // Fallback audio if YouTube fails
   audioUrl: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3",
+  // Featured lyric line from the song
+  songLyric: "Meri behna, tu hi mera gaurav hai! 💫",
   images: {
+    // Mascot - keep cute placeholder
     mascot: "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=400&h=400&fit=crop",
-    sisterPhoto: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&h=400&fit=crop",
+    // Main sister photo = solo5 (best one as requested) - LOCAL ONLY
+    sisterPhoto: "/photos/solo5.jpg",
+    // All solo photos of Tanisha
+    soloPhotos: [
+      "/photos/solo1.jpg",
+      "/photos/solo2.jpg",
+      "/photos/solo3.jpg",
+      "/photos/solo4.jpg",
+      "/photos/solo5.jpg",
+      "/photos/solo6.jpg",
+    ],
+    // Photos with both Kush & Tanisha together
+    withPhotos: [
+      "/photos/with1.jpg",
+      "/photos/with2.jpg",
+      "/photos/with3.jpg",
+    ],
+    // Memory grid - mix of solo + with photos
     memoryGrid: [
-      "https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?w=400&h=300&fit=crop",
-      "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=400&h=300&fit=crop",
-      "https://images.unsplash.com/photo-1523050854058-8df90110c7f1?w=400&h=300&fit=crop",
-      "https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?w=400&h=300&fit=crop",
+      "/photos/solo5.jpg",
+      "/photos/with1.jpg",
+      "/photos/solo1.jpg",
+      "/photos/with2.jpg",
     ],
   },
   texts: {
@@ -20,9 +45,11 @@ const CONFIG = {
     awardTitle: "Lifetime Best Sister Award",
     awardRecipient: "Tanisha",
     awardQuote:
-      "For being the most annoying and loving sister anyone could ask for – I wouldn't trade you for the world!",
+      "For being the most annoying and loving sister anyone could ask for \u2013 I wouldn't trade you for the world!",
     vinylLetter:
-      "Dear Tanisha, on this Rakhi, I want you to know that even though you steal my clothes, win every argument, and have a talent for teasing me mercilessly – you're also the most caring, supportive, and fun person in my life. You've taught me patience (really!) and how to laugh at myself. I'm lucky to have you as my sister. Love you loads!",
+      "Dear Tanisha, on this Rakhi, I want you to know that even though you steal my clothes, win every argument, and have a talent for teasing me mercilessly \u2013 you're also the most caring, supportive, and fun person in my life. You've taught me patience (really!) and how to laugh at myself. I'm lucky to have you as my sister. Love you loads!",
+    // Song lyric displayed on vinyl page
+    songLyricFull: "\u201CMeri behna, meri behna\u201D \u2014 tu hi meri duniya, tu hi mera gaurav hai!",
     jarItems: [
       "Your smile that lights up the room",
       "How you always listen (even when I'm boring)",

@@ -40,6 +40,29 @@ export default function VinylLetter({ onNext }) {
       </AnimatePresence>
 
       <div className="max-w-4xl w-full mx-auto">
+        {/* Song lyric banner */}
+        <motion.div
+          initial={{ opacity: 0, y: -20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.3 }}
+          className="text-center mb-4 sm:mb-6"
+        >
+          <div className="inline-flex items-center gap-2 px-4 sm:px-6 py-2 sm:py-3 rounded-full bg-white/40 backdrop-blur-md border border-pink-200/40 shadow-sm">
+            <span className="text-sm sm:text-base">🎵</span>
+            <p className="font-dancing text-sm sm:text-base md:text-lg text-pink-500 italic">
+              {CONFIG.texts.songLyricFull}
+            </p>
+          </div>
+          <a
+            href={`https://music.youtube.com/watch?v=${CONFIG.youtubeId}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="block mt-1 text-[10px] sm:text-xs text-pink-300/70 hover:text-pink-400 font-poppins cursor-pointer"
+          >
+            ♪ Tere Saath Hoon Main — Raksha Bandhan · Tap 🔇 top-right to play
+          </a>
+        </motion.div>
+
         {/* Mobile: stacked vertically, Desktop: side by side */}
         <div className="flex flex-col md:grid md:grid-cols-2 gap-6 md:gap-8 items-center">
           {/* Vinyl Record */}

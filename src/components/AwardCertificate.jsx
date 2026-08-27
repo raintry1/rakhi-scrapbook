@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import CONFIG from "../config";
+import { SafeImg, FALLBACK_SOLO } from "../utils/SafeImg";
 
 export default function AwardCertificate({ onNext }) {
   return (
@@ -77,14 +78,15 @@ export default function AwardCertificate({ onNext }) {
             {CONFIG.texts.awardRecipient}
           </motion.h3>
 
-          {/* Photo frame */}
+          {/* Photo frame - solo5 (best) - portrait */}
           <div className="flex justify-center mb-4 sm:mb-6">
             <div className="relative">
-              <div className="w-28 h-28 sm:w-36 sm:h-36 md:w-44 md:h-44 rounded-2xl overflow-hidden border-4 border-white/60 shadow-xl shadow-pink-200/30">
-                <img
+              <div className="w-32 h-40 sm:w-36 sm:h-44 md:w-44 md:h-52 rounded-2xl overflow-hidden border-4 border-white/60 shadow-xl shadow-pink-200/30">
+                <SafeImg
                   src={CONFIG.images.sisterPhoto}
                   alt={CONFIG.sisterName}
-                  className="w-full h-full object-cover"
+                  fallback={FALLBACK_SOLO}
+                  className="w-full h-full object-cover object-center"
                 />
               </div>
               <div className="absolute -bottom-2 -right-2 w-8 h-8 sm:w-10 sm:h-10 bg-pink-100 rounded-full flex items-center justify-center border-2 border-white shadow-md">

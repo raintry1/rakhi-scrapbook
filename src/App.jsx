@@ -52,7 +52,7 @@ export default function App() {
     <div className="min-h-dvh relative overflow-hidden stripe-bg">
       <FloatingElements />
 
-      {unlocked && <MusicToggle audioUrl={CONFIG.audioUrl} />}
+      {unlocked && <MusicToggle audioUrl={CONFIG.audioUrl} youtubeId={CONFIG.youtubeId} />}
 
       {/* Page navigation dots */}
       {unlocked && (
